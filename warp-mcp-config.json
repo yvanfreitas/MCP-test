@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-test-server": {
+      "command": "node",
+      "args": ["mcp-server.js"],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "working_directory": "C:\\Users\\yvanf\\Documents\\MCP-test"
+    }
+  }
+}
