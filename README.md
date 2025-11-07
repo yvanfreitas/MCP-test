@@ -5,6 +5,10 @@ Este projeto contém dois tipos de servidores:
 1. **HTTP Server** (`server.js`) - Um servidor REST API tradicional
 2. **MCP Server** (`mcp-server.js`) - Um servidor Model Context Protocol real
 
+<a href="https://glama.ai/mcp/servers/@yvanfreitas/MCP-test">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@yvanfreitas/MCP-test/badge" alt="Test Server MCP server" />
+</a>
+
 ## ⚠️ Diferença Importante
 
 ### HTTP Server (`server.js`)
